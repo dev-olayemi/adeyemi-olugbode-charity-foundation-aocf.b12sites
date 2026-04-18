@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /autogen-2025-07-01-153539/
+Sitemap: https://adeyemi-olugbode-charity-foundation-aocf.b12sites.com/sitemap.xml
